@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-gem 'rails',        '~> 7.2.3.2'
+gem 'rails',        '~> 8.0.5.2'
 gem 'puma',         '~> 7.2'
 gem "sprockets-rails"
 gem "dartsass-sprockets"
