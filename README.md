@@ -3,7 +3,7 @@
 The Doom Speed Demo Archive hosts speed demos recorded for doom engine games,
 including the original works by id, related projects such as heretic, and custom
 content created by the community.
-The archive currently stores over 111k demos, with 8k hours of content.
+The archive currently stores over 132k demos, with 10k hours of content.
 
 This iteration of DSDA is hosted at [dsdarchive.com](https://dsdarchive.com)
 The previous one was hosted at doomedsda.us by Andy Olivera, who, along with
