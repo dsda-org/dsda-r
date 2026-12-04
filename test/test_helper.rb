@@ -7,6 +7,7 @@ require 'minitest/spec'
 require 'capybara/rails'
 require 'capybara/minitest'
 require 'mocha/minitest'
+require 'ostruct'
 
 Minitest::Reporters.use!
 Capybara.javascript_driver = :selenium

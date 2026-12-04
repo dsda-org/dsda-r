@@ -1,8 +1,9 @@
 source 'https://rubygems.org'
 
-gem 'rails',        '~> 7.2.3.1'
+gem 'rails',        '~> 7.2.3.2'
 gem 'puma',         '~> 7.2'
-gem 'sass-rails',   '~> 5.0'
+gem "sprockets-rails"
+gem "dartsass-sprockets"
 gem 'uglifier',     '>= 1.3.0'
 gem 'coffee-rails', '~> 5.0'
 gem 'jquery-rails'
@@ -25,9 +26,11 @@ gem 'carrierwave', '~> 2.2.7'
 gem 'bootsnap', '>= 1.7.0'
 gem 'nokogiri', '~> 1.19.5', force_ruby_platform: true
 gem 'concurrent-ruby', '1.3.7'
+gem 'ostruct', '0.6.3'
+gem "json", "< 3"
 
 group :development, :test do
-  gem 'sqlite3', '~> 2.10.2'
+  gem 'sqlite3', '~> 2.10.2', force_ruby_platform: true
   gem 'byebug', platform: :mri
   gem 'pry'
 end
