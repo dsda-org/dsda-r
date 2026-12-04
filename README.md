@@ -34,7 +34,7 @@ categories, heretic / hexen demos, zandronum demos, and extra stats / options.
 ## Local Setup
 The archive can be set up locally for testing purposes. The steps are relatively straightforward:
 
-1) Install ruby 3.3
+1) Install ruby 4.0.10
 2) Make sure bundler is installed (`gem install bundler`)
 3) Clone or download this repository
 4) Move into the `dsda-r` directory
